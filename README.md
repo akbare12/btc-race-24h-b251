@@ -12,4 +12,7 @@ Vol-scaled washout sniper for the 24h BTC race: it waits for a volatility-scaled
 
 ## Grade-local
 
-Pending.
+- **Net PnL: +$7.159156** (return 0.007159156)
+- **Trades: 8** (two shots, 3 staged buys + 1 sell each), win rate 100%, max drawdown 0.49%, 0 rejected, fees $0.598185
+- Guardrails met; L1 regrade reproduced byte for byte
+- Action log: 09b957b3356217770563bb982cb3460dfcc67a5591ddd312b8c25a086cab0f95
